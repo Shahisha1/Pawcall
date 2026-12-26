@@ -72,7 +72,7 @@ Pawcall only considers entities already present in the current dimension and loa
 
 ### Movement behavior
 
-For each eligible pet, Pawcall asks the pet's navigation system to move toward the player at movement speed **1.25**. If a pet already has navigation in progress, Pawcall leaves that path alone instead of repeatedly resetting it.
+For each eligible pet, Pawcall asks the pet's navigation system to move toward the player at movement speed **1.25**. Because a pet can only plan a limited distance at once, Pawcall keeps re-planning its path for up to 30 seconds, until it arrives or is told to sit.
 
 Pets may fail to arrive if they are blocked by terrain, hazards, distance constraints, unloaded areas, or pathfinding limits. Sitting pets remain sitting.
 

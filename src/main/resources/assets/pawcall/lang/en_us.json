@@ -1,5 +1,7 @@
 {
   "item.pawcall.whistle": "Pawcall Whistle",
   "key.pawcall.whistle": "Call Pets",
-  "key.category.pawcall.main": "Pawcall"
+  "key.category.pawcall.main": "Pawcall",
+  "message.pawcall.none": "Pawcall: no pets ready within %s blocks",
+  "message.pawcall.called": "Pawcall: %s of %s pets on the way"
 }

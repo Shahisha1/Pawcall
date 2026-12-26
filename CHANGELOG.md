@@ -6,6 +6,24 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Fixed
+- Pets that were already walking somewhere now answer a call.
+- The whistle no longer stays on cooldown after switching worlds.
+- Pets keep being guided for up to 30 seconds, so long-range calls can get further.
+- The call message counts only pets that found a path.
+- A GitHub release can no longer trigger a second CurseForge upload from its tag.
+
+### Changed
+- Call messages show above the hotbar and can be translated.
+
+### Removed
+- The website, for now.
+
+## [1.1.1] - 2026-11-09
+
+### Added
+- Automatic CurseForge publishing from GitHub releases.
+
 ### Changed
 - Refreshed project metadata and documentation for release readiness.
 - Updated the Java package namespace from the placeholder `com.example` layout to `com.shahisha1.pawcall`.
@@ -21,5 +39,5 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Navigation-based pet recall (pets move toward the player; no teleporting).
 - One-second cooldown between calls and player feedback messages.
 
-[Unreleased]: https://github.com/Shahisha1/Pawcall/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/Shahisha1/Pawcall/releases/tag/v1.0.0
+[Unreleased]: https://github.com/Shahisha1/Pawcall/compare/v1.1.1...HEAD
+[1.1.1]: https://github.com/Shahisha1/Pawcall/releases/tag/v1.1.1

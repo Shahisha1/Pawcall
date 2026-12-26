@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [1.1.2] - 2026-12-26
+
 ### Fixed
 - Pets that were already walking somewhere now answer a call.
 - The whistle no longer stays on cooldown after switching worlds.
@@ -39,5 +41,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Navigation-based pet recall (pets move toward the player; no teleporting).
 - One-second cooldown between calls and player feedback messages.
 
-[Unreleased]: https://github.com/Shahisha1/Pawcall/compare/v1.1.1...HEAD
+[Unreleased]: https://github.com/Shahisha1/Pawcall/compare/v1.1.2...HEAD
+[1.1.2]: https://github.com/Shahisha1/Pawcall/releases/tag/v1.1.2
 [1.1.1]: https://github.com/Shahisha1/Pawcall/releases/tag/v1.1.1
